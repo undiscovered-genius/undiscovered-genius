@@ -1,0 +1,503 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 222" width="860" height="222" role="img" aria-label="Animated contribution skyline for undiscovered-genius">
+<defs><filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#0D47A1"/><stop offset="1" stop-color="#58A6FF"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="859" height="221" rx="14" fill="#0D1117" stroke="url(#edge)" stroke-opacity="0.55"/>
+<text x="44" y="24" fill="#58A6FF" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">36 contributions in the last year</text>
+<text x="44" y="80" fill="#6E7F95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Dec</text>
+<text x="89" y="80" fill="#6E7F95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Jan</text>
+<text x="149" y="80" fill="#6E7F95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Feb</text>
+<text x="209" y="80" fill="#6E7F95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Mar</text>
+<text x="284" y="80" fill="#6E7F95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Apr</text>
+<text x="344" y="80" fill="#6E7F95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10">May</text>
+<text x="419" y="80" fill="#6E7F95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Jun</text>
+<text x="479" y="80" fill="#6E7F95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Jul</text>
+<text x="539" y="80" fill="#6E7F95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Aug</text>
+<text x="614" y="80" fill="#6E7F95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Sep</text>
+<text x="674" y="80" fill="#6E7F95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Oct</text>
+<text x="734" y="80" fill="#6E7F95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Nov</text>
+<text x="36" y="111" text-anchor="end" fill="#6E7F95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Mon</text>
+<text x="36" y="141" text-anchor="end" fill="#6E7F95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Wed</text>
+<text x="36" y="171" text-anchor="end" fill="#6E7F95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="9">Fri</text>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0;0.0324;0.1924;1" dur="14s" repeatCount="indefinite"/>
+<rect x="44" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2025-12-14</title></rect>
+<rect x="44" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2025-12-15</title></rect>
+<rect x="44" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2025-12-16</title></rect>
+<rect x="44" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2025-12-17</title></rect>
+<rect x="44" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2025-12-18</title></rect>
+<rect x="44" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2025-12-19</title></rect>
+<rect x="44" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2025-12-20</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0;0.0504;0.2104;1" dur="14s" repeatCount="indefinite"/>
+<rect x="59" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2025-12-21</title></rect>
+<rect x="59" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2025-12-22</title></rect>
+<rect x="59" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2025-12-23</title></rect>
+<rect x="59" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2025-12-24</title></rect>
+<rect x="59" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2025-12-25</title></rect>
+<rect x="59" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2025-12-26</title></rect>
+<rect x="59" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2025-12-27</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0;0.0683;0.2283;1" dur="14s" repeatCount="indefinite"/>
+<rect x="74" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2025-12-28</title></rect>
+<rect x="74" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2025-12-29</title></rect>
+<rect x="74" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2025-12-30</title></rect>
+<rect x="74" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2025-12-31</title></rect>
+<rect x="74" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-01</title></rect>
+<rect x="74" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-02</title></rect>
+<rect x="74" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-03</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.0163;0.0863;0.2463;1" dur="14s" repeatCount="indefinite"/>
+<rect x="89" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-04</title></rect>
+<rect x="89" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-05</title></rect>
+<rect x="89" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-06</title></rect>
+<rect x="89" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-07</title></rect>
+<rect x="89" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-08</title></rect>
+<rect x="89" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-09</title></rect>
+<rect x="89" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-10</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.0343;0.1043;0.2643;1" dur="14s" repeatCount="indefinite"/>
+<rect x="104" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-11</title></rect>
+<rect x="104" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-12</title></rect>
+<rect x="104" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-13</title></rect>
+<rect x="104" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-14</title></rect>
+<rect x="104" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-15</title></rect>
+<rect x="104" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-16</title></rect>
+<rect x="104" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-17</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.0523;0.1223;0.2823;1" dur="14s" repeatCount="indefinite"/>
+<rect x="119" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-18</title></rect>
+<rect x="119" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-19</title></rect>
+<rect x="119" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-20</title></rect>
+<rect x="119" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-21</title></rect>
+<rect x="119" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-22</title></rect>
+<rect x="119" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-23</title></rect>
+<rect x="119" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-24</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.0703;0.1403;0.3003;1" dur="14s" repeatCount="indefinite"/>
+<rect x="134" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-25</title></rect>
+<rect x="134" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-26</title></rect>
+<rect x="134" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-27</title></rect>
+<rect x="134" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-28</title></rect>
+<rect x="134" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-29</title></rect>
+<rect x="134" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-30</title></rect>
+<rect x="134" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-01-31</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.0883;0.1583;0.3183;1" dur="14s" repeatCount="indefinite"/>
+<rect x="149" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-01</title></rect>
+<rect x="149" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-02</title></rect>
+<rect x="149" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-03</title></rect>
+<rect x="149" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-04</title></rect>
+<rect x="149" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-05</title></rect>
+<rect x="149" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-06</title></rect>
+<rect x="149" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-07</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.1063;0.1763;0.3363;1" dur="14s" repeatCount="indefinite"/>
+<rect x="164" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-08</title></rect>
+<rect x="164" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-09</title></rect>
+<rect x="164" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-10</title></rect>
+<rect x="164" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-11</title></rect>
+<rect x="164" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-12</title></rect>
+<rect x="164" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-13</title></rect>
+<rect x="164" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-14</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.1242;0.1942;0.3542;1" dur="14s" repeatCount="indefinite"/>
+<rect x="179" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-15</title></rect>
+<rect x="179" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-16</title></rect>
+<rect x="179" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-17</title></rect>
+<rect x="179" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-18</title></rect>
+<rect x="179" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-19</title></rect>
+<rect x="179" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-20</title></rect>
+<rect x="179" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-21</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.1422;0.2122;0.3722;1" dur="14s" repeatCount="indefinite"/>
+<rect x="194" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-22</title></rect>
+<rect x="194" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-23</title></rect>
+<rect x="194" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-24</title></rect>
+<rect x="194" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-25</title></rect>
+<rect x="194" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-26</title></rect>
+<rect x="194" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-27</title></rect>
+<rect x="194" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-02-28</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.1602;0.2302;0.3902;1" dur="14s" repeatCount="indefinite"/>
+<rect x="209" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-01</title></rect>
+<rect x="209" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-02</title></rect>
+<rect x="209" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-03</title></rect>
+<rect x="209" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-04</title></rect>
+<rect x="209" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-05</title></rect>
+<rect x="209" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-06</title></rect>
+<rect x="209" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-07</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.1782;0.2482;0.4082;1" dur="14s" repeatCount="indefinite"/>
+<rect x="224" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-08</title></rect>
+<rect x="224" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-09</title></rect>
+<rect x="224" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-10</title></rect>
+<rect x="224" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-11</title></rect>
+<rect x="224" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-12</title></rect>
+<rect x="224" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-13</title></rect>
+<rect x="224" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-14</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.1962;0.2662;0.4262;1" dur="14s" repeatCount="indefinite"/>
+<rect x="239" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-15</title></rect>
+<rect x="239" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-16</title></rect>
+<rect x="239" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-17</title></rect>
+<rect x="239" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-18</title></rect>
+<rect x="239" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-19</title></rect>
+<rect x="239" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-20</title></rect>
+<rect x="239" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-21</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.2142;0.2842;0.4442;1" dur="14s" repeatCount="indefinite"/>
+<rect x="254" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-22</title></rect>
+<rect x="254" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-23</title></rect>
+<rect x="254" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-24</title></rect>
+<rect x="254" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-25</title></rect>
+<rect x="254" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-26</title></rect>
+<rect x="254" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-27</title></rect>
+<rect x="254" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-28</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.2322;0.3022;0.4622;1" dur="14s" repeatCount="indefinite"/>
+<rect x="269" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-29</title></rect>
+<rect x="269" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-30</title></rect>
+<rect x="269" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-03-31</title></rect>
+<rect x="269" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-01</title></rect>
+<rect x="269" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-02</title></rect>
+<rect x="269" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-03</title></rect>
+<rect x="269" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-04</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.2501;0.3201;0.4801;1" dur="14s" repeatCount="indefinite"/>
+<rect x="284" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-05</title></rect>
+<rect x="284" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-06</title></rect>
+<rect x="284" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-07</title></rect>
+<rect x="284" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-08</title></rect>
+<rect x="284" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-09</title></rect>
+<rect x="284" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-10</title></rect>
+<rect x="284" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-11</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.2681;0.3381;0.4981;1" dur="14s" repeatCount="indefinite"/>
+<rect x="299" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-12</title></rect>
+<rect x="299" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-13</title></rect>
+<rect x="299" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-14</title></rect>
+<rect x="299" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-15</title></rect>
+<rect x="299" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-16</title></rect>
+<rect x="299" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-17</title></rect>
+<rect x="299" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-18</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.2861;0.3561;0.5161;1" dur="14s" repeatCount="indefinite"/>
+<rect x="314" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-19</title></rect>
+<rect x="314" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-20</title></rect>
+<rect x="314" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-21</title></rect>
+<rect x="314" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-22</title></rect>
+<rect x="314" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-23</title></rect>
+<rect x="314" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-24</title></rect>
+<rect x="314" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-25</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.3041;0.3741;0.5341;1" dur="14s" repeatCount="indefinite"/>
+<rect x="329" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-26</title></rect>
+<rect x="329" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-27</title></rect>
+<rect x="329" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-28</title></rect>
+<rect x="329" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-29</title></rect>
+<rect x="329" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-04-30</title></rect>
+<rect x="329" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-01</title></rect>
+<rect x="329" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-02</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.3221;0.3921;0.5521;1" dur="14s" repeatCount="indefinite"/>
+<rect x="344" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-03</title></rect>
+<rect x="344" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-04</title></rect>
+<rect x="344" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-05</title></rect>
+<rect x="344" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-06</title></rect>
+<rect x="344" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-07</title></rect>
+<rect x="344" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-08</title></rect>
+<rect x="344" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-09</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.3401;0.4101;0.5701;1" dur="14s" repeatCount="indefinite"/>
+<rect x="359" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-10</title></rect>
+<rect x="359" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-11</title></rect>
+<rect x="359" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-12</title></rect>
+<rect x="359" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-13</title></rect>
+<rect x="359" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-14</title></rect>
+<rect x="359" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-15</title></rect>
+<rect x="359" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-16</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.3581;0.4281;0.5881;1" dur="14s" repeatCount="indefinite"/>
+<rect x="374" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-17</title></rect>
+<rect x="374" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-18</title></rect>
+<rect x="374" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-19</title></rect>
+<rect x="374" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-20</title></rect>
+<rect x="374" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-21</title></rect>
+<rect x="374" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-22</title></rect>
+<rect x="374" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-23</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.376;0.446;0.606;1" dur="14s" repeatCount="indefinite"/>
+<rect x="389" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-24</title></rect>
+<rect x="389" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-25</title></rect>
+<rect x="389" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-26</title></rect>
+<rect x="389" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-27</title></rect>
+<rect x="389" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-28</title></rect>
+<rect x="389" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-29</title></rect>
+<rect x="389" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-30</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.394;0.464;0.624;1" dur="14s" repeatCount="indefinite"/>
+<rect x="404" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-05-31</title></rect>
+<rect x="404" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-01</title></rect>
+<rect x="404" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-02</title></rect>
+<rect x="404" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-03</title></rect>
+<rect x="404" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-04</title></rect>
+<rect x="404" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-05</title></rect>
+<rect x="404" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-06</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.412;0.482;0.642;1" dur="14s" repeatCount="indefinite"/>
+<rect x="419" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-07</title></rect>
+<rect x="419" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-08</title></rect>
+<rect x="419" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-09</title></rect>
+<rect x="419" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-10</title></rect>
+<rect x="419" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-11</title></rect>
+<rect x="419" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-12</title></rect>
+<rect x="419" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-13</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.43;0.5;0.66;1" dur="14s" repeatCount="indefinite"/>
+<rect x="434" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-14</title></rect>
+<rect x="434" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-15</title></rect>
+<rect x="434" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-16</title></rect>
+<rect x="434" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-17</title></rect>
+<rect x="434" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-18</title></rect>
+<rect x="434" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-19</title></rect>
+<rect x="434" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-20</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.448;0.518;0.678;1" dur="14s" repeatCount="indefinite"/>
+<rect x="449" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-21</title></rect>
+<rect x="449" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-22</title></rect>
+<rect x="449" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-23</title></rect>
+<rect x="449" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-24</title></rect>
+<rect x="449" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-25</title></rect>
+<rect x="449" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-26</title></rect>
+<rect x="449" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-27</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.466;0.536;0.696;1" dur="14s" repeatCount="indefinite"/>
+<rect x="464" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-28</title></rect>
+<rect x="464" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-29</title></rect>
+<rect x="464" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-06-30</title></rect>
+<rect x="464" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-01</title></rect>
+<rect x="464" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-02</title></rect>
+<rect x="464" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-03</title></rect>
+<rect x="464" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-04</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.484;0.554;0.714;1" dur="14s" repeatCount="indefinite"/>
+<rect x="479" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-05</title></rect>
+<rect x="479" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-06</title></rect>
+<rect x="479" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-07</title></rect>
+<rect x="479" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-08</title></rect>
+<rect x="479" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-09</title></rect>
+<rect x="479" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-10</title></rect>
+<rect x="479" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-11</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.5019;0.5719;0.7319;1" dur="14s" repeatCount="indefinite"/>
+<rect x="494" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-12</title></rect>
+<rect x="494" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-13</title></rect>
+<rect x="494" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-14</title></rect>
+<rect x="494" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-15</title></rect>
+<rect x="494" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-16</title></rect>
+<rect x="494" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-17</title></rect>
+<rect x="494" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-18</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.5199;0.5899;0.7499;1" dur="14s" repeatCount="indefinite"/>
+<rect x="509" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-19</title></rect>
+<rect x="509" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-20</title></rect>
+<rect x="509" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-21</title></rect>
+<rect x="509" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-22</title></rect>
+<rect x="509" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-23</title></rect>
+<rect x="509" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-24</title></rect>
+<rect x="509" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-25</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.5379;0.6079;0.7679;1" dur="14s" repeatCount="indefinite"/>
+<rect x="524" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-26</title></rect>
+<rect x="524" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-27</title></rect>
+<rect x="524" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-28</title></rect>
+<rect x="524" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-29</title></rect>
+<rect x="524" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-30</title></rect>
+<rect x="524" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-07-31</title></rect>
+<rect x="524" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-01</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.5559;0.6259;0.7859;1" dur="14s" repeatCount="indefinite"/>
+<rect x="539" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-02</title></rect>
+<rect x="539" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-03</title></rect>
+<rect x="539" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-04</title></rect>
+<rect x="539" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-05</title></rect>
+<rect x="539" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-06</title></rect>
+<rect x="539" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-07</title></rect>
+<rect x="539" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-08</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.5739;0.6439;0.8039;1" dur="14s" repeatCount="indefinite"/>
+<rect x="554" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-09</title></rect>
+<rect x="554" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-10</title></rect>
+<rect x="554" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-11</title></rect>
+<rect x="554" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-12</title></rect>
+<rect x="554" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-13</title></rect>
+<rect x="554" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-14</title></rect>
+<rect x="554" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-15</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.5919;0.6619;0.8219;1" dur="14s" repeatCount="indefinite"/>
+<rect x="569" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-16</title></rect>
+<rect x="569" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-17</title></rect>
+<rect x="569" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-18</title></rect>
+<rect x="569" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-19</title></rect>
+<rect x="569" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-20</title></rect>
+<rect x="569" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-21</title></rect>
+<rect x="569" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-22</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.6099;0.6799;0.8399;1" dur="14s" repeatCount="indefinite"/>
+<rect x="584" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-23</title></rect>
+<rect x="584" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-24</title></rect>
+<rect x="584" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-25</title></rect>
+<rect x="584" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-26</title></rect>
+<rect x="584" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-27</title></rect>
+<rect x="584" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-28</title></rect>
+<rect x="584" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-29</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.6278;0.6978;0.8578;1" dur="14s" repeatCount="indefinite"/>
+<rect x="599" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-30</title></rect>
+<rect x="599" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-08-31</title></rect>
+<rect x="599" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-01</title></rect>
+<rect x="599" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-02</title></rect>
+<rect x="599" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-03</title></rect>
+<rect x="599" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-04</title></rect>
+<rect x="599" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-05</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.6458;0.7158;0.8758;1" dur="14s" repeatCount="indefinite"/>
+<rect x="614" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-06</title></rect>
+<rect x="614" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-07</title></rect>
+<rect x="614" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-08</title></rect>
+<rect x="614" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-09</title></rect>
+<rect x="614" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-10</title></rect>
+<rect x="614" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-11</title></rect>
+<rect x="614" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-12</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.6638;0.7338;0.8938;1" dur="14s" repeatCount="indefinite"/>
+<rect x="629" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-13</title></rect>
+<rect x="629" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-14</title></rect>
+<rect x="629" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-15</title></rect>
+<rect x="629" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-16</title></rect>
+<rect x="629" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-17</title></rect>
+<rect x="629" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-18</title></rect>
+<rect x="629" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-19</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.6818;0.7518;0.9118;1" dur="14s" repeatCount="indefinite"/>
+<rect x="644" y="86" width="12" height="12" rx="3" fill="#488CFF" filter="url(#glow)"><animate attributeName="opacity" values="0.82;1;0.82" dur="4.19s" begin="0.1s" repeatCount="indefinite"/><title>3 contributions on 2026-09-20</title></rect>
+<rect x="644" y="101" width="12" height="12" rx="3" fill="#488CFF" filter="url(#glow)"><animate attributeName="opacity" values="0.82;1;0.82" dur="3.17s" begin="0.89s" repeatCount="indefinite"/><title>3 contributions on 2026-09-21</title></rect>
+<rect x="644" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-22</title></rect>
+<rect x="644" y="131" width="12" height="12" rx="3" fill="#96BEFF"><animate attributeName="opacity" values="0.82;1;0.82" dur="4.46s" begin="2.71s" repeatCount="indefinite"/><title>1 contribution on 2026-09-23</title></rect>
+<rect x="644" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-24</title></rect>
+<rect x="644" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-25</title></rect>
+<rect x="644" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-26</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.6998;0.7698;0.9298;1" dur="14s" repeatCount="indefinite"/>
+<rect x="659" y="86" width="12" height="12" rx="3" fill="#96BEFF"><animate attributeName="opacity" values="0.82;1;0.82" dur="4.9s" begin="0.35s" repeatCount="indefinite"/><title>1 contribution on 2026-09-27</title></rect>
+<rect x="659" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-28</title></rect>
+<rect x="659" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-29</title></rect>
+<rect x="659" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-09-30</title></rect>
+<rect x="659" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-01</title></rect>
+<rect x="659" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-02</title></rect>
+<rect x="659" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-03</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.7178;0.7878;0.9478;1" dur="14s" repeatCount="indefinite"/>
+<rect x="674" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-04</title></rect>
+<rect x="674" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-05</title></rect>
+<rect x="674" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-06</title></rect>
+<rect x="674" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-07</title></rect>
+<rect x="674" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-08</title></rect>
+<rect x="674" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-09</title></rect>
+<rect x="674" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-10</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.7358;0.8058;0.9658;1" dur="14s" repeatCount="indefinite"/>
+<rect x="689" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-11</title></rect>
+<rect x="689" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-12</title></rect>
+<rect x="689" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-13</title></rect>
+<rect x="689" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-14</title></rect>
+<rect x="689" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-15</title></rect>
+<rect x="689" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-16</title></rect>
+<rect x="689" y="176" width="12" height="12" rx="3" fill="#96BEFF"><animate attributeName="opacity" values="0.82;1;0.82" dur="3.58s" begin="0.12s" repeatCount="indefinite"/><title>1 contribution on 2026-10-17</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.7537;0.8237;0.9837;1" dur="14s" repeatCount="indefinite"/>
+<rect x="704" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-18</title></rect>
+<rect x="704" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-19</title></rect>
+<rect x="704" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-20</title></rect>
+<rect x="704" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-21</title></rect>
+<rect x="704" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-22</title></rect>
+<rect x="704" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-23</title></rect>
+<rect x="704" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-24</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.7717;0.8417;1;1" dur="14s" repeatCount="indefinite"/>
+<rect x="719" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-25</title></rect>
+<rect x="719" y="101" width="12" height="12" rx="3" fill="#2979FF" filter="url(#glow)"><animate attributeName="opacity" values="0.82;1;0.82" dur="3.01s" begin="2.02s" repeatCount="indefinite"/><title>4 contributions on 2026-10-26</title></rect>
+<rect x="719" y="116" width="12" height="12" rx="3" fill="#96BEFF"><animate attributeName="opacity" values="0.82;1;0.82" dur="2.47s" begin="0.8s" repeatCount="indefinite"/><title>1 contribution on 2026-10-27</title></rect>
+<rect x="719" y="131" width="12" height="12" rx="3" fill="#96BEFF"><animate attributeName="opacity" values="0.82;1;0.82" dur="4.22s" begin="2.18s" repeatCount="indefinite"/><title>1 contribution on 2026-10-28</title></rect>
+<rect x="719" y="146" width="12" height="12" rx="3" fill="#96BEFF"><animate attributeName="opacity" values="0.82;1;0.82" dur="3.02s" begin="2.36s" repeatCount="indefinite"/><title>1 contribution on 2026-10-29</title></rect>
+<rect x="719" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-10-30</title></rect>
+<rect x="719" y="176" width="12" height="12" rx="3" fill="#488CFF" filter="url(#glow)"><animate attributeName="opacity" values="0.82;1;0.82" dur="4.67s" begin="0.03s" repeatCount="indefinite"/><title>3 contributions on 2026-10-31</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.7897;0.8597;1;1" dur="14s" repeatCount="indefinite"/>
+<rect x="734" y="86" width="12" height="12" rx="3" fill="#6BA3FF" filter="url(#glow)"><animate attributeName="opacity" values="0.82;1;0.82" dur="4.66s" begin="2.79s" repeatCount="indefinite"/><title>2 contributions on 2026-11-01</title></rect>
+<rect x="734" y="101" width="12" height="12" rx="3" fill="#96BEFF"><animate attributeName="opacity" values="0.82;1;0.82" dur="3.35s" begin="0.62s" repeatCount="indefinite"/><title>1 contribution on 2026-11-02</title></rect>
+<rect x="734" y="116" width="12" height="12" rx="3" fill="#96BEFF"><animate attributeName="opacity" values="0.82;1;0.82" dur="5.08s" begin="1.35s" repeatCount="indefinite"/><title>1 contribution on 2026-11-03</title></rect>
+<rect x="734" y="131" width="12" height="12" rx="3" fill="#96BEFF"><animate attributeName="opacity" values="0.82;1;0.82" dur="2.66s" begin="0.39s" repeatCount="indefinite"/><title>1 contribution on 2026-11-04</title></rect>
+<rect x="734" y="146" width="12" height="12" rx="3" fill="#96BEFF"><animate attributeName="opacity" values="0.82;1;0.82" dur="4.77s" begin="2.41s" repeatCount="indefinite"/><title>1 contribution on 2026-11-05</title></rect>
+<rect x="734" y="161" width="12" height="12" rx="3" fill="#96BEFF"><animate attributeName="opacity" values="0.82;1;0.82" dur="4.66s" begin="2.92s" repeatCount="indefinite"/><title>1 contribution on 2026-11-06</title></rect>
+<rect x="734" y="176" width="12" height="12" rx="3" fill="#96BEFF"><animate attributeName="opacity" values="0.82;1;0.82" dur="3.9s" begin="3.89s" repeatCount="indefinite"/><title>1 contribution on 2026-11-07</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.8077;0.8777;1;1" dur="14s" repeatCount="indefinite"/>
+<rect x="749" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-08</title></rect>
+<rect x="749" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-09</title></rect>
+<rect x="749" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-10</title></rect>
+<rect x="749" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-11</title></rect>
+<rect x="749" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-12</title></rect>
+<rect x="749" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-13</title></rect>
+<rect x="749" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-14</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.8257;0.8957;1;1" dur="14s" repeatCount="indefinite"/>
+<rect x="764" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-15</title></rect>
+<rect x="764" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-16</title></rect>
+<rect x="764" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-17</title></rect>
+<rect x="764" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-18</title></rect>
+<rect x="764" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-19</title></rect>
+<rect x="764" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-20</title></rect>
+<rect x="764" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-21</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.8437;0.9137;1;1" dur="14s" repeatCount="indefinite"/>
+<rect x="779" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-22</title></rect>
+<rect x="779" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-23</title></rect>
+<rect x="779" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-24</title></rect>
+<rect x="779" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-25</title></rect>
+<rect x="779" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-26</title></rect>
+<rect x="779" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-27</title></rect>
+<rect x="779" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-28</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.8617;0.9317;1;1" dur="14s" repeatCount="indefinite"/>
+<rect x="794" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-29</title></rect>
+<rect x="794" y="101" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-11-30</title></rect>
+<rect x="794" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-12-01</title></rect>
+<rect x="794" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-12-02</title></rect>
+<rect x="794" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-12-03</title></rect>
+<rect x="794" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-12-04</title></rect>
+<rect x="794" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-12-05</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.8796;0.9496;1;1" dur="14s" repeatCount="indefinite"/>
+<rect x="809" y="86" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-12-06</title></rect>
+<rect x="809" y="101" width="12" height="12" rx="3" fill="#96BEFF"><animate attributeName="opacity" values="0.82;1;0.82" dur="3.46s" begin="2.21s" repeatCount="indefinite"/><title>1 contribution on 2026-12-07</title></rect>
+<rect x="809" y="116" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-12-08</title></rect>
+<rect x="809" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-12-09</title></rect>
+<rect x="809" y="146" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-12-10</title></rect>
+<rect x="809" y="161" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-12-11</title></rect>
+<rect x="809" y="176" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-12-12</title></rect>
+</g>
+<g opacity="0.72"><animate attributeName="opacity" values="0.72;0.72;1;0.72;0.72" keyTimes="0;0.8976;0.9676;1;1" dur="14s" repeatCount="indefinite"/>
+<rect x="824" y="86" width="12" height="12" rx="3" fill="#2979FF" filter="url(#glow)"><animate attributeName="opacity" values="0.82;1;0.82" dur="4.72s" begin="2.47s" repeatCount="indefinite"/><title>4 contributions on 2026-12-13</title></rect>
+<rect x="824" y="101" width="12" height="12" rx="3" fill="#6BA3FF" filter="url(#glow)"><animate attributeName="opacity" values="0.82;1;0.82" dur="4.81s" begin="2.31s" repeatCount="indefinite"/><title>2 contributions on 2026-12-14</title></rect>
+<rect x="824" y="116" width="12" height="12" rx="3" fill="#96BEFF"><animate attributeName="opacity" values="0.82;1;0.82" dur="4.37s" begin="0.18s" repeatCount="indefinite"/><title>1 contribution on 2026-12-15</title></rect>
+<rect x="824" y="131" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"><title>0 contributions on 2026-12-16</title></rect>
+<rect x="824" y="146" width="12" height="12" rx="3" fill="#96BEFF"><animate attributeName="opacity" values="0.82;1;0.82" dur="3.04s" begin="1.16s" repeatCount="indefinite"/><title>1 contribution on 2026-12-17</title></rect>
+</g>
+<text x="685" y="210" text-anchor="end" fill="#6E7F95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Less</text>
+<rect x="691" y="200" width="12" height="12" rx="3" fill="#0A0E14" stroke="#1B2736"/>
+<rect x="706" y="200" width="12" height="12" rx="3" fill="#D7E7FF" stroke="none"/>
+<rect x="721" y="200" width="12" height="12" rx="3" fill="#A6C8FF" stroke="none"/>
+<rect x="736" y="200" width="12" height="12" rx="3" fill="#6DA4FF" stroke="none"/>
+<rect x="751" y="200" width="12" height="12" rx="3" fill="#2979FF" stroke="none"/>
+<text x="770" y="210" fill="#6E7F95" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10">More</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.04;0.96;1" dur="14s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="2,34;836,34" dur="14s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="translate" values="0,0;0,-5;0,0" dur="0.9s" repeatCount="indefinite"/><image width="42" height="42" href="data:image/png;base64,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"/></g></g>
+</svg>
