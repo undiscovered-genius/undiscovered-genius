@@ -32,8 +32,8 @@ MUTED = "#6E7F95"
 CELL, GAP = 12, 3
 PITCH = CELL + GAP
 LEFT, RIGHT = 44, 24
-LANE_TOP, OWL_H = 34, 42          # owl flight lane above the grid
-GRID_TOP = LANE_TOP + OWL_H + 10
+OWL_H = 40                        # owl flies directly over the heatmap
+GRID_TOP = 56
 TRAVEL_SECONDS = 14
 
 QUERY = """
@@ -134,6 +134,8 @@ def build_svg(weeks, total, owl_svg, owl_w, user):
     # Owl flies from just off the left edge to just past the right edge of the grid.
     x_start, x_end = grid_left - owl_w, grid_left + grid_w
     span = x_end - x_start
+    # Vertically centred on the 7 rows, so the owl glides across the cells themselves.
+    owl_y = round(GRID_TOP + (7 * PITCH - GAP) / 2 - OWL_H / 2)
 
     out = []
     a = out.append
@@ -143,6 +145,8 @@ def build_svg(weeks, total, owl_svg, owl_w, user):
       '<filter id="glow" x="-80%" y="-80%" width="260%" height="260%">'
       '<feGaussianBlur stdDeviation="2.6" result="b"/>'
       '<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
+      '<filter id="owlshadow" x="-40%" y="-40%" width="180%" height="190%">'
+      '<feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#000" flood-opacity="0.85"/></filter>'
       '<linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#0D47A1"/>'
       '<stop offset="1" stop-color="#58A6FF"/></linearGradient></defs>')
     a(f'<rect x="0.5" y="0.5" width="{width-1}" height="{height-1}" rx="14" fill="{BG}" '
@@ -202,12 +206,12 @@ def build_svg(weeks, total, owl_svg, owl_w, user):
     a(f'<text x="{lx + 5*PITCH + 4}" y="{ly+10}" fill="{MUTED}" '
       f'font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10">More</text>')
 
-    # Owl: flies left → right, bobbing; fades at the ends, then loops.
+    # Owl: flies left → right OVER the heatmap, bobbing; fades at the ends, then loops.
     a(f'<g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.04;0.96;1" '
       f'dur="{TRAVEL_SECONDS}s" repeatCount="indefinite"/>'
       f'<animateTransform attributeName="transform" type="translate" '
-      f'values="{x_start},{LANE_TOP};{x_end},{LANE_TOP}" dur="{TRAVEL_SECONDS}s" repeatCount="indefinite"/>'
-      f'<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-5;0,0" '
+      f'values="{x_start},{owl_y};{x_end},{owl_y}" dur="{TRAVEL_SECONDS}s" repeatCount="indefinite"/>'
+      f'<g filter="url(#owlshadow)"><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" '
       f'dur="0.9s" repeatCount="indefinite"/>{owl_svg}</g></g>')
 
     a("</svg>")
